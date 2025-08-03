@@ -1,0 +1,26 @@
+<!--iframe.html-->
+<!--An HTML iframe is used to display a web page within a web page.-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="iframe.css">
+</head>
+<body>
+    <iframe src="practice.html" title="iframetitle"></iframe>
+    <!--An iframe can be used as the target frame for a link.
+
+The target attribute of the link must refer to the name attribute of the iframe:-->
+<iframe src="practice.html" name="iframea" title=""></iframe>
+<p><a href="https://www.w3schools.com" target="iframea">GFG</a></p>
+</body>
+</html>
+
+//iframe.css
+iframe {
+    width: 500px;
+    height: 300px;
+    border: 5px solid purple;
+}
