@@ -1,0 +1,86 @@
+Forms
+<form action="server-url" method="POST">
+    <!-- form elements -->
+</form>
+action: where data is sent
+method : GET/POST
+
+<form action="/submit" method="POST">
+    Name: <input type="text" name="username"><br><br>
+    Password: <input type="password" name="password"><br><br>
+    <input type="submit" value="Login">
+</form>
+
+Input types:
+<input type="text" name="username">
+<input type="password" name="password">
+<input type="password" name="password">
+<input type="number" name="age">
+<input type="tel" name="phone">  : Phone number input
+<input type="search" name="search">  //same as text, but styled differently
+radio:
+     <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female
+checkbox:
+    <input type="checkbox" name="skills" value="java"> Java
+    <input type="checkbox" name="skills" value="python"> Python
+submit: Submit form: <input type="submit" value="Submit">
+Reset: <input type="reset" value="Reset">
+button: <input type="button" value="Click Me">
+file: <input type="file" name="file">
+hidden: not visible to user: <input type="hidden" name="userId" value="101">
+date: <input type="date" name="dob">
+time: <input type="time" name="time">
+datetime-local: <input type="datetime-local" name="meeting">
+month: <input type="month" name="month">
+week: <input type="week" name="week">
+color: <input type="color" name="color">
+range: <input type="range" min="0" max="100">
+image: submits button as image : <input type="image" src="submit.png">
+
+name is required to send data to backend
+
+<select>
+  select is used to create a dropdown list
+</select>
+<option> defines each item inside the dropdown
+
+  <select name="field_name">
+    <option value="value1">Option 1</option>
+    <option value="value2">Option 2</option>
+</select>
+Important attributes in select
+value: What gets sent to backend = blr : <option value="blr">Bangalore</option>
+selected(Default option): <option value="blr" selected>Bangalore</option>
+disabled: <option disabled>Select City</option>
+multiple (Select multiple options)
+    <select name="skills" multiple>
+    <option>Java</option>
+    <option>Python</option>
+    <option>SQL</option>
+</select>
+size(Visible options): <select size="3">
+    <option>Java</option>
+    <option>Python</option>
+    <option>SQL</option>
+</select>
+
+Grouping Options (<optgroup>) : Helps to organize dropdown items
+  <select>
+    <optgroup label="South India">
+        <option>Bangalore</option>
+        <option>Chennai</option>
+    </optgroup>
+
+    <optgroup label="North India">
+        <option>Delhi</option>
+        <option>Punjab</option>
+    </optgroup>
+</select>
+
+  Validations: Form validation ensures that user input is correct before submitting the form
+        required: Makes field mandatory         <input type="text" name="name" required>
+        minlength and maxlength:  <input type="text" name="username" minlength="3" maxlength="10">
+        readonly: cannot edit: <input type="text" value="India" readonly>
+        disabled : <input type="text" disabled> not sent to server
+        step (for numbers): <input type="number" step="2">  
