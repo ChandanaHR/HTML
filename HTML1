@@ -1,0 +1,627 @@
+Introduction to HTML
+What is HTML?
+
+HTML stands for HyperText Markup Language.
+
+HyperText → Text that contains links to other web pages.
+Markup → Uses tags to define the structure of content.
+Language → A standard language used to create web pages.
+
+HTML is not a programming language because it does not contain logic like loops or conditions. It is a markup language that tells the browser what to display.
+
+Real-Time Example
+
+Think of building a house:
+
+HTML → Structure (walls, doors, windows)
+CSS → Paint and decoration
+JavaScript → Electricity and automation
+
+Without HTML, there is no webpage structure.
+
+How Websites Work
+
+When you type a website like:
+
+https://www.google.com
+
+the following happens:
+
+User
+   │
+   ▼
+Browser (Chrome)
+   │
+   ▼
+Internet
+   │
+   ▼
+Web Server
+   │
+   ▼
+Returns HTML, CSS, JavaScript
+   │
+   ▼
+Browser Displays Website
+Step-by-Step
+
+Step 1
+
+User enters a website URL.
+
+https://example.com
+
+↓
+
+Step 2
+
+Browser sends a request to the server.
+
+↓
+
+Step 3
+
+Server sends
+
+HTML
+CSS
+JavaScript
+Images
+
+↓
+
+Step 4
+
+Browser combines everything and displays the webpage.
+
+HTML Document Structure
+
+Every HTML page follows this basic structure.
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First Website</title>
+</head>
+
+<body>
+
+    <h1>Welcome</h1>
+    <p>This is my first webpage.</p>
+
+</body>
+
+</html>
+Structure Explanation
+<!DOCTYPE html>
+
+Tells the browser:
+
+This document is HTML5.
+
+<html>
+
+Root element.
+
+Everything inside the webpage comes here.
+
+<head>
+
+Contains information about the webpage.
+
+Examples:
+
+Title
+CSS
+Meta tags
+Icons
+
+The content inside <head> is not displayed on the webpage.
+
+<body>
+
+Everything visible to the user is written here.
+
+Examples
+
+Images
+Buttons
+Paragraphs
+Tables
+HTML5 Overview
+
+HTML5 is the latest version of HTML.
+
+It introduced many new features.
+
+New Features
+Semantic Tags
+Audio
+Video
+Canvas
+Local Storage
+Geolocation
+Better Forms
+Responsive Support
+
+Example:
+
+<header>
+    Website Header
+</header>
+
+<nav>
+    Navigation
+</nav>
+
+<section>
+    Main Content
+</section>
+
+<footer>
+    Copyright 2026
+</footer>
+2. Basic Tags
+<!DOCTYPE html>
+
+Declares HTML5.
+
+<!DOCTYPE html>
+
+Must be the first line.
+
+<html>
+
+Root element.
+
+<html>
+
+</html>
+
+Everything goes inside it.
+
+<head>
+
+Contains webpage information.
+
+<head>
+
+<title>My Website</title>
+
+</head>
+<title>
+
+Displays the webpage title on the browser tab.
+
+<title>Learning HTML</title>
+
+Browser:
+
+Learning HTML
+<body>
+
+Contains everything visible.
+
+<body>
+
+<h1>Hello</h1>
+
+<p>Welcome</p>
+
+</body>
+
+Output
+
+Hello
+
+Welcome
+Complete Example
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>HTML Tutorial</title>
+
+</head>
+
+<body>
+
+<h1>Welcome to HTML</h1>
+
+<p>This is my first webpage.</p>
+
+</body>
+
+</html>
+
+Output
+
+Welcome to HTML
+
+This is my first webpage.
+3. Headings
+
+HTML provides 6 heading levels.
+
+<h1>Main Heading</h1>
+
+<h2>Heading 2</h2>
+
+<h3>Heading 3</h3>
+
+<h4>Heading 4</h4>
+
+<h5>Heading 5</h5>
+
+<h6>Heading 6</h6>
+
+Output
+
+Main Heading
+
+Heading 2
+
+Heading 3
+
+Heading 4
+
+Heading 5
+
+Heading 6
+Interview Point
+
+<h1> is the most important heading.
+
+Usually only one <h1> should be used per page for better SEO.
+
+4. Paragraph
+
+Used for writing text.
+
+<p>
+HTML is easy to learn.
+</p>
+
+Output
+
+HTML is easy to learn.
+
+Multiple paragraphs:
+
+<p>Java</p>
+
+<p>Python</p>
+
+<p>HTML</p>
+5. Line Break & Horizontal Line
+<br>
+
+Moves text to the next line.
+
+Hello<br>
+World
+
+Output
+
+Hello
+World
+<hr>
+
+Creates a horizontal line.
+
+HTML
+
+<hr>
+
+CSS
+
+Output
+
+HTML
+-------------------
+
+CSS
+6. Text Formatting Tags
+<b> (Bold)
+<b>HTML</b>
+
+Output
+
+HTML
+
+Used only for visual bold text.
+
+<strong>
+<strong>Important</strong>
+
+Output
+
+Important
+
+Also indicates the text is important (semantic meaning).
+
+<i>
+<i>Italic Text</i>
+
+Output
+
+Italic Text
+
+Used for visual italics.
+
+<em>
+<em>Emphasized</em>
+
+Output
+
+Emphasized
+
+Adds emphasis and semantic meaning.
+
+<u>
+
+Underline text.
+
+<u>HTML</u>
+
+Output
+
+<u>HTML</u>
+
+<mark>
+
+Highlights text.
+
+<mark>Important</mark>
+
+Output
+
+<mark>Important</mark>
+
+<small>
+
+Smaller text.
+
+Normal
+
+<small>Small Text</small>
+<sup>
+
+Superscript.
+
+10<sup>2</sup>
+
+Output
+
+10²
+<sub>
+
+Subscript.
+
+H<sub>2</sub>O
+
+Output
+
+H₂O
+<del>
+
+Deleted text.
+
+<del>₹500</del>
+
+Output
+
+₹500
+
+<ins>
+
+Inserted text.
+
+<ins>₹300</ins>
+
+Output
+
+<u>₹300</u>
+
+Complete Example
+<b>Bold</b><br>
+
+<strong>Important</strong><br>
+
+<i>Italic</i><br>
+
+<em>Emphasis</em><br>
+
+<u>Underline</u><br>
+
+<mark>Highlight</mark><br>
+
+<small>Small Text</small><br>
+
+10<sup>2</sup><br>
+
+H<sub>2</sub>O<br>
+
+<del>Old Price</del><br>
+
+<ins>New Price</ins>
+7. Comments
+
+Comments are ignored by the browser.
+
+Used for notes.
+
+<!-- This is a comment -->
+
+Example
+
+<!-- Website Header -->
+
+<h1>ChanixCode</h1>
+
+<!-- About Section -->
+
+<p>Learning HTML</p>
+
+Nothing inside comments is displayed.
+
+8. Lists
+
+There are 3 types of lists.
+
+Ordered List (<ol>)
+
+Displays items with numbers.
+
+<ol>
+
+<li>Java</li>
+
+<li>Python</li>
+
+<li>HTML</li>
+
+</ol>
+
+Output
+
+1. Java
+
+2. Python
+
+3. HTML
+Unordered List (<ul>)
+
+Displays bullet points.
+
+<ul>
+
+<li>Apple</li>
+
+<li>Mango</li>
+
+<li>Orange</li>
+
+</ul>
+
+Output
+
+• Apple
+
+• Mango
+
+• Orange
+Description List (<dl>)
+
+Used for terms and definitions.
+
+<dl>
+
+<dt>HTML</dt>
+
+<dd>HyperText Markup Language</dd>
+
+<dt>CSS</dt>
+
+<dd>Cascading Style Sheets</dd>
+
+</dl>
+
+Output
+
+HTML
+    HyperText Markup Language
+
+CSS
+    Cascading Style Sheets
+9. Links
+
+Created using the <a> (anchor) tag.
+
+External Link
+<a href="https://www.google.com">
+Google
+</a>
+
+Clicking opens Google's website.
+
+Internal Link
+
+Links to another page in the same project.
+
+<a href="about.html">
+About Us
+</a>
+
+Suppose your project contains:
+
+project/
+
+index.html
+
+about.html
+
+Clicking About Us opens about.html.
+
+Email Link
+
+Opens the user's default email app with the recipient pre-filled.
+
+<a href="mailto:abc@gmail.com">
+Email Us
+</a>
+Phone Link
+
+On supported devices (especially mobiles), tapping the link opens the dialer.
+
+<a href="tel:+919876543210">
+Call Us
+</a>
+Open Link in New Tab
+<a href="https://www.google.com" target="_blank">
+Google
+</a>
+
+target="_blank" opens the link in a new browser tab.
+
+10. Images
+
+Displayed using the <img> tag.
+
+Local Image
+
+Suppose your project folder is:
+
+project/
+
+index.html
+
+images/
+
+logo.png
+<img src="images/logo.png">
+Online Image
+<img src="https://example.com/image.jpg">
+Width
+<img src="flower.jpg" width="300">
+
+Sets the image width to 300 pixels.
+
+Height
+<img src="flower.jpg" height="200">
+
+Sets the image height to 200 pixels.
+
+Alt Attribute
+<img src="flower.jpg" alt="Beautiful red flower">
+
+The alt text is shown if the image cannot be loaded and is also read by screen readers, improving accessibility.
+
+Complete Image Example
+<img
+    src="images/profile.jpg"
+    alt="Profile Photo"
+    width="200"
+    height="250">
