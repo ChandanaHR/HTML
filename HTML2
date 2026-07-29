@@ -1,0 +1,186 @@
+HTML Elements
+<input>
+
+The <input> element is used to create different types of input fields.
+
+Syntax
+<input type="text">
+Example
+Name:
+
+<input type="text">
+
+Output
+
+Name: [____________]
+
+The type attribute decides what kind of input field will be displayed.
+
+Examples:
+
+text
+password
+email
+number
+date
+radio
+checkbox
+file
+color
+range
+submit
+reset
+2. <label>
+
+A <label> provides a description for an input field.
+
+Without Label
+<input type="text">
+
+User doesn't know what to enter.
+
+With Label
+<label>Name</label>
+
+<input type="text">
+
+Output
+
+Name
+
+[____________]
+Using the for Attribute
+<label for="username">
+
+Name
+
+</label>
+
+<input
+type="text"
+id="username">
+
+When you click Name, the cursor automatically moves to the input box.
+
+This improves accessibility.
+
+3. <textarea>
+
+Used for entering multiple lines of text.
+
+Example:
+
+<label>Address</label>
+
+<br>
+
+<textarea rows="5" cols="30">
+
+</textarea>
+
+Output
+
+Address
+
+------------------------
+|                      |
+|                      |
+|                      |
+|                      |
+------------------------
+Common Uses
+Address
+Feedback
+Comments
+Reviews
+4. <select>
+
+Creates a dropdown list.
+
+Example
+
+<label>City</label>
+
+<select>
+
+<option>Bangalore</option>
+
+<option>Mysore</option>
+
+<option>Mangalore</option>
+
+</select>
+
+Output
+
+City
+
+▼ Bangalore
+5. <option>
+
+Represents each item inside a dropdown.
+
+Example
+
+<select>
+
+<option>Java</option>
+
+<option>Python</option>
+
+<option>HTML</option>
+
+</select>
+
+Output
+
+▼ Java
+
+Dropdown
+
+Java
+
+Python
+
+HTML
+6. <optgroup>
+
+Groups related options inside a dropdown.
+
+Example
+
+<select>
+
+<optgroup label="Programming">
+
+<option>Java</option>
+
+<option>Python</option>
+
+</optgroup>
+
+<optgroup label="Database">
+
+<option>MySQL</option>
+
+<option>MongoDB</option>
+
+</optgroup>
+
+</select>
+
+Output
+
+Programming
+
+   Java
+
+   Python
+
+Database
+
+   MySQL
+
+   MongoDB
+
+Useful when there are many options.
